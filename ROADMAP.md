@@ -2,10 +2,6 @@
 
 Last updated: 2026-12-15
 
-## Current state
-
-The public repository and initial project documentation exist. No application code, hardware verification, releases or adoption have been established.
-
 ## Milestone 1 — MIDI discovery (next)
 
 Build a small browser-based diagnostic tool, with no backend or account requirement.
@@ -18,7 +14,7 @@ Build a small browser-based diagnostic tool, with no backend or account requirem
 - [ ] Document observed channel assignments, tuning, note lifecycle and expression support, including firmware and connection type.
 - [ ] Determine whether physical string/fret inference is reliable. If it is not, show pitch-only data and clearly label uncertainty.
 
-Exit criterion: repeatable simulated tests and a real-device test that establishes what OpenGuitar can and cannot infer. Hardware claims must follow observations.
+Exit criterion: repeatable simulated tests and a real-device test that establishes what OpenGuitar can and cannot infer.
 
 ## Milestone 2 — Interactive fretboard (first useful release)
 
@@ -33,7 +29,7 @@ Exit criterion: a guitarist can connect a supported device, play and obtain unde
 
 ## Milestone 3 — Feedback and compatibility
 
-- [ ] Invite real guitarists and developers to test the release.
+- [ ] Invite guitarists and developers to test the release.
 - [ ] Prioritize reported issues over speculative feature growth.
 - [ ] Add reproducible MIDI fixtures and regression tests.
 - [ ] Improve accessibility, latency and device compatibility based on evidence.
@@ -45,4 +41,4 @@ Interactive theory lessons; ear training; song practice with authorized content;
 
 ## Maintenance
 
-Keep work in small, independently useful increments. Use issues and release notes to track real work, not artificial activity. Reassess priorities after each release. No fixed delivery calendar or adoption claims.
+Keep work in small, independently useful increments. Use issues and release notes to track progress and incorporate community feedback. Reassess priorities after each release.

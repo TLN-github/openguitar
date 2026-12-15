@@ -2,13 +2,13 @@
 
 ## Mission
 
-Build an enjoyable, accessible, open-source musical environment centered on guitar playing. Prioritize useful software and genuine musical experiences over feature count or repository activity.
+Build an enjoyable, accessible, open-source musical environment centered on guitar playing. Prioritize useful software, musical quality and an enjoyable playing experience.
 
 ## Working context
 
 Read README.md and ROADMAP.md at the beginning of development sessions. Inspect the actual code, branch and relevant issues before making claims or changes. The roadmap is the durable source of current priorities; update it when material progress or decisions change.
 
-The project is a lightweight hobby project. Keep it independent of other repositories, businesses, customer data and private infrastructure. Prefer small sessions and avoid expanding scope without maintainer agreement.
+Keep development lightweight and sustainable. Keep it independent of other repositories, businesses, customer data and private infrastructure. Prefer small sessions and avoid expanding scope without maintainer agreement.
 
 ## Initial technical direction
 
@@ -19,7 +19,7 @@ Separate MIDI input, event normalization, active-note state, device profiles, mu
 ## MIDI and musical correctness
 
 - Test with simulated events before hardware testing; label simulated results.
-- Treat AeroBand as the first intended test device, not confirmed supported hardware.
+- Use AeroBand as the initial hardware testing device.
 - Verify real device and firmware behavior before relying on string/channel mappings, expression, tuning or note-off semantics.
 - MIDI pitch alone does not determine a physical guitar string or fret. Report ambiguity rather than inventing precision.
 - Handle zero-velocity note-on, overlapping notes, device disconnects and state resets.
@@ -29,14 +29,16 @@ Separate MIDI input, event normalization, active-note state, device profiles, mu
 
 ## Engineering and collaboration
 
+Keep public-facing documentation positive, concise and vision-led. Describe planned capabilities as goals and document technical limitations where they help users or developers.
+
 - Keep changes focused and review existing files before editing.
 - Preserve the MIT license and respect dependency and asset licenses. Use original, public-domain or appropriately licensed musical examples; do not bundle unauthorized songs or tablature.
 - Default to processing MIDI locally. No analytics, uploads or accounts without explicit maintainer approval. Never commit secrets, personal details or private data.
 - Provide clear errors, keyboard-accessible controls and useful fallbacks for unsupported browsers or denied MIDI permissions.
 - Add tests for new parsing and theory logic; run available checks before claiming success. Report limitations and hardware tests that remain outstanding.
-- Commit with descriptive messages. Never fabricate tests, community adoption, hardware compatibility, maintenance history or contributor activity.
+- Commit with descriptive messages and document verified results.
 - Do not force-push, change repository visibility, publish releases, or alter licenses without explicit authorization.
 
 ## Checkpoint
 
-At the end of a meaningful work session, summarize what actually changed, what was tested, open questions and the next actionable step. Update ROADMAP.md if priorities or milestone status changed. Keep durable notes concise; no elaborate project management system is necessary.
+At the end of a meaningful work session, summarize what actually changed, what was tested, open questions and the next actionable step. Update ROADMAP.md if priorities or milestone status changed. Keep durable notes concise.

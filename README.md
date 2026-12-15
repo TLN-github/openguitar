@@ -6,11 +6,9 @@ An open-source interactive music playground for MIDI guitarists to explore, lear
 
 Turn a guitar into an interface for exploring music. OpenGuitar aims to help guitarists understand what they play, discover new musical relationships, and ultimately express themselves more freely. The instrument should be at the center of the experience, not a mouse or a textbook.
 
-## Project status
+## Development focus
 
-Early development. No working application or supported hardware has been verified yet.
-
-The first release will focus on one useful experience: a browser-based interactive fretboard with live MIDI input, note recognition and chord identification. AeroBand Guitar is the first intended test device; support for other MIDI instruments will follow evidence from testing.
+Our first focus is an interactive fretboard that brings live MIDI input, note recognition and harmonic exploration together in the browser. OpenGuitar is designed around open MIDI standards, with AeroBand as our initial development device.
 
 ## Design principles
 
@@ -20,18 +18,18 @@ The first release will focus on one useful experience: a browser-based interacti
 - Support open MIDI standards and isolate device-specific behavior.
 - Build useful small releases before expanding scope.
 
-## Long-term possibilities
+## The OpenGuitar experience
 
 | Mode | Intended experience |
 | --- | --- |
 | Explore | Visualize notes, chords and musical relationships as you play. |
 | Learn | Interactive guitar theory and ear training. |
-| Perform | Practice original, public-domain or appropriately licensed music. |
+| Perform | Practice songs and develop your performance skills. |
 | Jam | Play with responsive virtual musicians. |
 | Create | Experiment with harmony, arrangement and composition. |
 | Arcade | Games that develop practical musical skills. |
 
-These are directions, not implemented features or release commitments.
+These six areas guide the long-term direction of OpenGuitar.
 
 ## Getting involved
 
